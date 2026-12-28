@@ -69,8 +69,8 @@
 .card__title {
   padding: 3px 10px;
   font-size: 18px;
-  font-weight: 700;
-  font-variation-settings: 'wght' var(--title-weight, 700);
+  font-weight: var(--title-weight, 785);
+  font-variation-settings: 'wght' var(--title-weight, 785);
   line-height: 1.22;
 }
 
